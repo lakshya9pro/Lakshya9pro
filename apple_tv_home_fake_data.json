@@ -1,0 +1,2311 @@
+{
+  "app": {
+    "name": "Kineflex",
+    "locale": "en-IN",
+    "currency": "INR",
+    "theme": {
+      "background": "#050505",
+      "text": "#FFFFFF",
+      "accent": "#4B46F5"
+    }
+  },
+  "header": {
+    "logoText": "Kineflex",
+    "profile": {
+      "icon": "user",
+      "image": null,
+      "action": "openProfile"
+    }
+  },
+  "heroes": [
+    {
+      "id": 95480,
+      "title": "SLOW HORSES",
+      "subtitle": "2026 Winner",
+      "award": "Emmy® Award",
+      "contentType": "TV Show",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "rating": "A",
+      "year": 2022,
+      "hue": 150,
+      "image": "https://image.tmdb.org/t/p/w1280/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/peE0Gab2MWjXPlAYhakxjHciNPr.png",
+      "videoplayback": "https://cdn.videy.co/0BfLR3qx1.mp4",
+      "primaryButton": {
+        "label": "Renew Apple TV",
+        "action": "renewSubscription"
+      },
+      "secondaryButton": {
+        "icon": "plus",
+        "label": "Add to Watchlist",
+        "action": "addToWatchlist"
+      },
+      "subscriptionText": "₹75.00/month. Cancel at any time. Terms apply."
+    },
+    {
+      "id": 213375,
+      "title": "VISIONQUEST",
+      "subtitle": "Marvel Television",
+      "award": "New Series",
+      "contentType": "TV Show",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "rating": "TV-14",
+      "year": 2026,
+      "hue": 75,
+      "image": "https://image.tmdb.org/t/p/original/njHswtl8iDjZekuZXrROVRVway2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+      "poster": "https://image.tmdb.org/t/p/original/njHswtl8iDjZekuZXrROVRVway2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mQwaoWvWJGiuVY6CT1V6AiuSIqi.png",
+      "videoplayback": "",
+      "primaryButton": {
+        "label": "Stream Now",
+        "action": "stream"
+      },
+      "secondaryButton": {
+        "icon": "plus",
+        "label": "Add to Watchlist",
+        "action": "addToWatchlist"
+      },
+      "subscriptionText": "Included with Apple TV+"
+    },
+    {
+      "id": 5920,
+      "title": "THE MENTALIST",
+      "subtitle": "Critically Acclaimed",
+      "award": "Golden Globe® Nominee",
+      "contentType": "TV Show",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "rating": "U",
+      "year": 2008,
+      "hue": 160,
+      "image": "https://image.tmdb.org/t/p/original/atDLfmpldVHzSrBNA4y4Y4G2L5u.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
+      "poster": "https://image.tmdb.org/t/p/original/atDLfmpldVHzSrBNA4y4Y4G2L5u.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dhIKKkMbccJ8AhKvI8ERnESvOAi.png",
+      "videoplayback": "",
+      "primaryButton": {
+        "label": "Stream Now",
+        "action": "stream"
+      },
+      "secondaryButton": {
+        "icon": "plus",
+        "label": "Add to Watchlist",
+        "action": "addToWatchlist"
+      },
+      "subscriptionText": "Included with Apple TV+"
+    },
+    {
+      "id": 1003596,
+      "title": "AVENGERS: DOOMSDAY",
+      "subtitle": "Marvel Studios",
+      "award": "In Theatres 2026",
+      "contentType": "Movie",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": "U/A 13+",
+      "year": 2026,
+      "hue": 132,
+      "image": "https://image.tmdb.org/t/p/original/cFKNpdyzdE1HMFeiCXEoVrY9IEH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/cFKNpdyzdE1HMFeiCXEoVrY9IEH.jpg",
+      "poster": "https://image.tmdb.org/t/p/original/cFKNpdyzdE1HMFeiCXEoVrY9IEH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ggTGX5lMwzoSbm2WmlAFBK0EQdO.png",
+      "videoplayback": "",
+      "primaryButton": {
+        "label": "Watch Trailer",
+        "action": "trailer"
+      },
+      "secondaryButton": {
+        "icon": "plus",
+        "label": "Add to Watchlist",
+        "action": "addToWatchlist"
+      },
+      "subscriptionText": "Coming Soon to Apple TV"
+    },
+    {
+      "id": 11436,
+      "title": "BIGG BOSS",
+      "subtitle": "India's #1 Reality Show",
+      "award": "Fan Favorite",
+      "contentType": "TV Show",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": "U/A 16+",
+      "year": 2006,
+      "hue": 132,
+      "image": "https://image.tmdb.org/t/p/w1280/aNjKIoBIxxdvxxP7wqDYCs2eD70.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aNjKIoBIxxdvxxP7wqDYCs2eD70.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/AspHixRhWg5q8sOER7BoZ3U6xsn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eNAreeSk8DUMrMpfc1crnfgp7Jh.png",
+      "videoplayback": "",
+      "primaryButton": {
+        "label": "Stream Now",
+        "action": "stream"
+      },
+      "secondaryButton": {
+        "icon": "plus",
+        "label": "Add to Watchlist",
+        "action": "addToWatchlist"
+      },
+      "subscriptionText": "Included with Apple TV+"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top-picks",
+      "title": "Today’s Top Picks for You",
+      "layout": "horizontalPosterCarousel",
+      "items": [
+        {
+          "id": 101352,
+          "title": "Panchayat",
+          "contentType": "TV Show",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "rating": "UA 13+",
+          "year": 2026,
+          "hue": 238,
+          "image": "https://image.tmdb.org/t/p/w342/8ivTX5q2otqXvH815BcOhxVkTPW.jpg",
+          "playid": "tt12004706"
+        },
+        {
+          "id": 1544847,
+          "title": "Pradhama Drishtiya Kuttakkar",
+          "contentType": "Movie",
+          "genres": [
+            "Crime",
+            "Mystery",
+            "Thriller"
+          ],
+          "rating": "UA 13+",
+          "year": 2026,
+          "hue": 150,
+          "image": "https://image.tmdb.org/t/p/w342/yJ78kbekUBZMcxla1lXABI9o2wL.jpg",
+          "playid": "tt38265603"
+        },
+        {
+          "id": 70523,
+          "title": "Dark",
+          "contentType": "TV Show",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery",
+            "Sci-fi-fantasy"
+          ],
+          "rating": "A",
+          "year": 2017,
+          "hue": 213,
+          "image": "https://image.tmdb.org/t/p/w342/mTNtzdhe4KNuySkTwTY1rHoniEz.jpg",
+          "playid": "tt5753856"
+        },
+        {
+          "id": 1402181,
+          "title": "Scene",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime",
+            "Romance"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 261,
+          "image": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+          "playid": "tt38192494"
+        },
+        {
+          "id": 1327835,
+          "title": "Mookuthi Amman 2",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Fantasy"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 349,
+          "image": "https://image.tmdb.org/t/p/w342/dNNzsstJeQxnESyH0hZcLGblLMz.jpg",
+          "playid": "tt32909364"
+        },
+        {
+          "id": 281722,
+          "title": "O Saathi Re",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 65,
+          "image": "https://image.tmdb.org/t/p/w342/eX2DKTgy9BFD0YWqUShhJsDf14P.jpg",
+          "playid": "tt35933285"
+        },
+        {
+          "id": 294607,
+          "title": "Trinity",
+          "contentType": "TV Show",
+          "genres": [
+            "Crime",
+            "Drama",
+            "War-politics"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 132,
+          "image": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+          "playid": "tt37433759"
+        },
+        {
+          "id": 233732,
+          "title": "Jo Bachay Hain Sang Samait Lo",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "NC16",
+          "year": 2026,
+          "hue": 167,
+          "image": "https://image.tmdb.org/t/p/w342/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+          "playid": "tt28756872"
+        },
+        {
+          "id": 1645554,
+          "title": "Dalimb",
+          "contentType": "Movie",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "A",
+          "year": 2026,
+          "hue": 142,
+          "image": "https://image.tmdb.org/t/p/w342/8C2UXllAuBTcantXuKG7pObrvtn.jpg",
+          "playid": "tt40415766"
+        },
+        {
+          "id": 1269325,
+          "title": "Drishyam: The Conclusion",
+          "contentType": "Movie",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 24,
+          "image": "https://image.tmdb.org/t/p/w342/67FsF2kpgEZ1T5Qos4adgqm9dLf.jpg",
+          "playid": "tt27050858"
+        },
+        {
+          "id": 1709391,
+          "title": "Hanuman Ansh",
+          "contentType": "Movie",
+          "genres": [
+            "Drama",
+            "Family"
+          ],
+          "rating": "U",
+          "year": 2026,
+          "hue": 95,
+          "image": "https://image.tmdb.org/t/p/w342/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
+          "playid": "tt39390582"
+        },
+        {
+          "id": 11436,
+          "title": "Bigg Boss",
+          "contentType": "TV Show",
+          "genres": [
+            "Family",
+            "Reality"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 343,
+          "image": "https://image.tmdb.org/t/p/w342/AspHixRhWg5q8sOER7BoZ3U6xsn.jpg",
+          "playid": "tt1281973"
+        },
+        {
+          "id": 298550,
+          "title": "Friends Sex and Games",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "TV-MA",
+          "year": 2026,
+          "hue": 212,
+          "image": "https://image.tmdb.org/t/p/w342/zijeb3WqqTIYJm3mmp1sb0uNGUj.jpg",
+          "playid": "tt37180305"
+        },
+        {
+          "id": 71712,
+          "title": "The Good Doctor",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "U",
+          "year": 2020,
+          "hue": 172,
+          "image": "https://image.tmdb.org/t/p/w342/luhKkdD80qe62fwop6sdrXK9jUT.jpg",
+          "playid": "tt6470478"
+        },
+        {
+          "id": 1196943,
+          "title": "Chhaava",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Drama",
+            "History"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 271,
+          "image": "https://image.tmdb.org/t/p/w342/ubRsrzb6NRW8YhVTJ6jG1kpNvCi.jpg",
+          "playid": "tt27922706"
+        }
+      ]
+    },
+    {
+      "id": "netflix-originals",
+      "title": "Only on Netflix",
+      "layout": "horizontalPosterCarousel",
+      "items": [
+        {
+          "id": 1196943,
+          "title": "Chhaava",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Drama",
+            "History"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 271,
+          "image": "https://image.tmdb.org/t/p/w342/ubRsrzb6NRW8YhVTJ6jG1kpNvCi.jpg",
+          "playid": "tt27922706"
+        },
+        {
+          "id": 399579,
+          "title": "Alita: Battle Angel",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Science-fiction"
+          ],
+          "rating": "UA",
+          "year": 2019,
+          "hue": 211,
+          "image": "https://image.tmdb.org/t/p/w342/xRWht48C2V8XNfzvPehyClOvDni.jpg",
+          "playid": "tt0437086"
+        },
+        {
+          "id": 950396,
+          "title": "The Gorge",
+          "contentType": "Movie",
+          "genres": [
+            "Romance",
+            "Science-fiction",
+            "Thriller"
+          ],
+          "rating": "UA 16+",
+          "year": 2025,
+          "hue": 18,
+          "image": "https://image.tmdb.org/t/p/w342/7iMBZzVZtG0oBug4TfqDb9ZxAOa.jpg",
+          "playid": "tt13654226"
+        },
+        {
+          "id": 1481600,
+          "title": "Operation Kabul",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Drama",
+            "History",
+            "War"
+          ],
+          "rating": "NR",
+          "year": 2025,
+          "hue": 219,
+          "image": "https://image.tmdb.org/t/p/w342/3cnmJVJA3CGVBYdSOrniTuPeuCM.jpg",
+          "playid": "tt34375721"
+        },
+        {
+          "id": 95396,
+          "title": "Severance",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Sci-fi-fantasy"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 1,
+          "image": "https://image.tmdb.org/t/p/w342/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+          "playid": "tt11280740"
+        },
+        {
+          "id": 11436,
+          "title": "Bigg Boss",
+          "contentType": "TV Show",
+          "genres": [
+            "Family",
+            "Reality"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 343,
+          "image": "https://image.tmdb.org/t/p/w342/AspHixRhWg5q8sOER7BoZ3U6xsn.jpg",
+          "playid": "tt1281973"
+        },
+        {
+          "id": 233732,
+          "title": "Jo Bachay Hain Sang Samait Lo",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "NC16",
+          "year": 2026,
+          "hue": 167,
+          "image": "https://image.tmdb.org/t/p/w342/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+          "playid": "tt28756872"
+        },
+        {
+          "id": 70523,
+          "title": "Dark",
+          "contentType": "TV Show",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery",
+            "Sci-fi-fantasy"
+          ],
+          "rating": "A",
+          "year": 2017,
+          "hue": 213,
+          "image": "https://image.tmdb.org/t/p/w342/mTNtzdhe4KNuySkTwTY1rHoniEz.jpg",
+          "playid": "tt5753856"
+        },
+        {
+          "id": 281722,
+          "title": "O Saathi Re",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 65,
+          "image": "https://image.tmdb.org/t/p/w342/eX2DKTgy9BFD0YWqUShhJsDf14P.jpg",
+          "playid": "tt35933285"
+        },
+        {
+          "id": 1136423,
+          "title": "Meiyazhagan",
+          "contentType": "Movie",
+          "genres": [
+            "Drama",
+            "Family"
+          ],
+          "rating": "U",
+          "year": 2024,
+          "hue": 211,
+          "image": "https://image.tmdb.org/t/p/w342/ngDEH7YqVaMCAD4LpNxRl6ScJnw.jpg",
+          "playid": "tt26758372"
+        },
+        {
+          "id": 288672,
+          "title": "Pride and Prejudice",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "TV-PG",
+          "year": 2026,
+          "hue": 181,
+          "image": "https://image.tmdb.org/t/p/w342/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+          "playid": "tt36475261"
+        },
+        {
+          "id": 1588626,
+          "title": "In a Holidaze",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy",
+            "Fantasy",
+            "Romance"
+          ],
+          "rating": "PG-13",
+          "year": 2026,
+          "hue": 87,
+          "image": "https://image.tmdb.org/t/p/w342/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+          "playid": "tt34691287"
+        },
+        {
+          "id": 14544,
+          "title": "Koffee with Karan",
+          "contentType": "TV Show",
+          "genres": [
+            "Talk"
+          ],
+          "rating": "A",
+          "year": 2026,
+          "hue": 340,
+          "image": "https://image.tmdb.org/t/p/w342/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+          "playid": "tt0445883"
+        },
+        {
+          "id": 1803837,
+          "title": "Summer Holidays",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Family"
+          ],
+          "rating": "NR",
+          "year": 2026,
+          "hue": 61,
+          "image": "https://image.tmdb.org/t/p/w342/cud7NYBCaB5nmljeBGGPnrjYlMj.jpg",
+          "playid": "tt43089752"
+        },
+        {
+          "id": 1402181,
+          "title": "Scene",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime",
+            "Romance"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 261,
+          "image": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+          "playid": "tt38192494"
+        }
+      ]
+    },
+    {
+      "id": "india-top-10",
+      "title": "Shop: Top 10 purchases in India",
+      "layout": "rankedFeaturedCarousel",
+      "items": [
+        {
+          "id": 969681,
+          "title": "Spider-Man: Brand New Day",
+          "contentType": "Movie",
+          "genres": [
+            "Science Fiction",
+            "Action"
+          ],
+          "rating": "U/A 13+",
+          "year": 2026,
+          "hdid": "78kg1vnvmm1eqxg",
+          "hue": 355,
+          "image": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+          "badge": "NEW MOVIE",
+          "rank": 1,
+          "action": "Rent",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+          "poster": "https://image.tmdb.org/t/p/w780/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
+        },
+        {
+          "id": 23738,
+          "title": "Quantum Quest: A Cassini Space Odyssey",
+          "contentType": "Movie",
+          "genres": [
+            "Family",
+            "Animation"
+          ],
+          "rating": "U/A 13+",
+          "year": 2010,
+          "hue": 225,
+          "image": "https://image.tmdb.org/t/p/w1280/vo1DCKxA6ZEuNyLgpKjTfiqXvlW.jpg",
+          "badge": "POPULAR",
+          "rank": 2,
+          "action": "Rent",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/vo1DCKxA6ZEuNyLgpKjTfiqXvlW.jpg",
+          "poster": "https://image.tmdb.org/t/p/w780/md7df6iYifH2VFfRrj0YnT0HD4z.jpg"
+        },
+        {
+          "id": 239523,
+          "title": "Hunter x Hunter: The Last Mission",
+          "contentType": "Movie",
+          "genres": [
+            "Adventure",
+            "Animation"
+          ],
+          "rating": "U/A 13+",
+          "year": 2013,
+          "stid": "4zwbvrrbpVsK6Rr",
+          "hue": 165,
+          "image": "https://image.tmdb.org/t/p/w1280/2zFHwJ4sLEW4EHdwRaeaBzMQ3oX.jpg",
+          "badge": "TOP 10",
+          "rank": 3,
+          "action": "Rent",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/2zFHwJ4sLEW4EHdwRaeaBzMQ3oX.jpg",
+          "poster": "https://image.tmdb.org/t/p/w780/zbmRzkxKeDjoYh5757d7RXiX2by.jpg"
+        },
+        {
+          "id": 36288,
+          "title": "Night and the City",
+          "contentType": "Movie",
+          "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "rating": "U/A 13+",
+          "year": 1992,
+          "hue": 280,
+          "image": "https://image.tmdb.org/t/p/w1280/8xzT2QUSaAzSCXEgSVj44M4xwHZ.jpg",
+          "badge": "TOP 10",
+          "rank": 4,
+          "action": "Rent",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/8xzT2QUSaAzSCXEgSVj44M4xwHZ.jpg",
+          "poster": "https://image.tmdb.org/t/p/w780/tyImRcDzTdwIhRReKla6CFpXnPX.jpg"
+        },
+        {
+          "id": 8914,
+          "title": "Deep Blue Sea",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Horror"
+          ],
+          "rating": "U/A 13+",
+          "year": 1999,
+          "hue": 205,
+          "image": "https://image.tmdb.org/t/p/w1280/bdDTda15ZPbNumwkKa9eH9RplIe.jpg",
+          "badge": "TOP 10",
+          "rank": 5,
+          "action": "Rent",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/bdDTda15ZPbNumwkKa9eH9RplIe.jpg",
+          "poster": "https://image.tmdb.org/t/p/w780/fyn0zyCI4kIlbDoHH0Hzv09hDC5.jpg"
+        },
+        {
+          "id": 1184918,
+          "title": "The Wild Robot",
+          "contentType": "Movie",
+          "genres": [
+            "Family",
+            "Animation"
+          ],
+          "rating": "U/A 13+",
+          "year": 2024,
+          "hue": 120,
+          "image": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+          "badge": "TOP 10",
+          "rank": 6,
+          "action": "Rent",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+          "poster": "https://image.tmdb.org/t/p/w780/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg"
+        },
+        {
+          "id": 1487622,
+          "title": "Golden Hour",
+          "contentType": "Movie",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "U/A 13+",
+          "year": 2025,
+          "hue": 35,
+          "image": "https://image.tmdb.org/t/p/w1280/8xxEHPHdOQ7yIloExjt5RtmxeAX.jpg",
+          "badge": "TOP 10",
+          "rank": 7,
+          "action": "Rent",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/8xxEHPHdOQ7yIloExjt5RtmxeAX.jpg",
+          "poster": "https://image.tmdb.org/t/p/w780/rOBIsNBueE8YLROYniiOp6EkkIo.jpg"
+        },
+        {
+          "id": 204037,
+          "title": "Desert Runners",
+          "contentType": "Movie",
+          "genres": [
+            "Documentary"
+          ],
+          "rating": "U/A 13+",
+          "year": 2013,
+          "hue": 25,
+          "image": "https://image.tmdb.org/t/p/w1280/kV1uExTdqorJfIZBkIG95vYPwKQ.jpg",
+          "badge": "TOP 10",
+          "rank": 8,
+          "action": "Rent",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/kV1uExTdqorJfIZBkIG95vYPwKQ.jpg",
+          "poster": "https://image.tmdb.org/t/p/w780/j3WBxdN3o243jcQd6SDr6crd9Bl.jpg"
+        },
+        {
+          "id": 616651,
+          "title": "Stillwater",
+          "contentType": "Movie",
+          "genres": [
+            "Drama",
+            "Crime"
+          ],
+          "rating": "U/A 13+",
+          "year": 2021,
+          "hue": 190,
+          "image": "https://image.tmdb.org/t/p/w1280/6NqfrYDfOoWTxv9uLVPIsACHV3x.jpg",
+          "badge": "TOP 10",
+          "rank": 9,
+          "action": "Rent",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/6NqfrYDfOoWTxv9uLVPIsACHV3x.jpg",
+          "poster": "https://image.tmdb.org/t/p/w780/1lrPR7ah1KElPKnCsxmIRE1OlIh.jpg"
+        },
+        {
+          "id": 63424,
+          "title": "Fermat's Last Theorem",
+          "contentType": "Movie",
+          "genres": [
+            "Documentary"
+          ],
+          "rating": "U/A 13+",
+          "year": 1996,
+          "hue": 245,
+          "image": "https://image.tmdb.org/t/p/w1280/tHIjI8LljSfymzfIBdrkzB1sNqh.jpg",
+          "badge": "TOP 10",
+          "rank": 10,
+          "action": "Rent",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/tHIjI8LljSfymzfIBdrkzB1sNqh.jpg",
+          "poster": "https://image.tmdb.org/t/p/w780/60sm99uczsfed3rU7CrrCLuw4AV.jpg"
+        }
+      ]
+    },
+    {
+      "id": "recommended-movies",
+      "title": "Recommended Movies",
+      "layout": "largePosterCarousel",
+      "items": [
+        {
+          "id": 1196943,
+          "title": "Chhaava",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Drama",
+            "History"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 271,
+          "image": "https://image.tmdb.org/t/p/w342/ubRsrzb6NRW8YhVTJ6jG1kpNvCi.jpg",
+          "playid": "tt27922706"
+        },
+        {
+          "id": 399579,
+          "title": "Alita: Battle Angel",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Science-fiction"
+          ],
+          "rating": "UA",
+          "year": 2019,
+          "hue": 211,
+          "image": "https://image.tmdb.org/t/p/w342/xRWht48C2V8XNfzvPehyClOvDni.jpg",
+          "playid": "tt0437086"
+        },
+        {
+          "id": 950396,
+          "title": "The Gorge",
+          "contentType": "Movie",
+          "genres": [
+            "Romance",
+            "Science-fiction",
+            "Thriller"
+          ],
+          "rating": "UA 16+",
+          "year": 2025,
+          "hue": 18,
+          "image": "https://image.tmdb.org/t/p/w342/7iMBZzVZtG0oBug4TfqDb9ZxAOa.jpg",
+          "playid": "tt13654226"
+        },
+        {
+          "id": 1481600,
+          "title": "Operation Kabul",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Drama",
+            "History",
+            "War"
+          ],
+          "rating": "NR",
+          "year": 2025,
+          "hue": 219,
+          "image": "https://image.tmdb.org/t/p/w342/3cnmJVJA3CGVBYdSOrniTuPeuCM.jpg",
+          "playid": "tt34375721"
+        },
+        {
+          "id": 1136423,
+          "title": "Meiyazhagan",
+          "contentType": "Movie",
+          "genres": [
+            "Drama",
+            "Family"
+          ],
+          "rating": "U",
+          "year": 2024,
+          "hue": 211,
+          "image": "https://image.tmdb.org/t/p/w342/ngDEH7YqVaMCAD4LpNxRl6ScJnw.jpg",
+          "playid": "tt26758372"
+        },
+        {
+          "id": 1588626,
+          "title": "In a Holidaze",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy",
+            "Fantasy",
+            "Romance"
+          ],
+          "rating": "PG-13",
+          "year": 2026,
+          "hue": 87,
+          "image": "https://image.tmdb.org/t/p/w342/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+          "playid": "tt34691287"
+        },
+        {
+          "id": 1803837,
+          "title": "Summer Holidays",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Family"
+          ],
+          "rating": "NR",
+          "year": 2026,
+          "hue": 61,
+          "image": "https://image.tmdb.org/t/p/w342/cud7NYBCaB5nmljeBGGPnrjYlMj.jpg",
+          "playid": "tt43089752"
+        },
+        {
+          "id": 1402181,
+          "title": "Scene",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime",
+            "Romance"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 261,
+          "image": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+          "playid": "tt38192494"
+        },
+        {
+          "id": 1544847,
+          "title": "Pradhama Drishtiya Kuttakkar",
+          "contentType": "Movie",
+          "genres": [
+            "Crime",
+            "Mystery",
+            "Thriller"
+          ],
+          "rating": "UA 13+",
+          "year": 2026,
+          "hue": 150,
+          "image": "https://image.tmdb.org/t/p/w342/yJ78kbekUBZMcxla1lXABI9o2wL.jpg",
+          "playid": "tt38265603"
+        },
+        {
+          "id": 1327835,
+          "title": "Mookuthi Amman 2",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Fantasy"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 349,
+          "image": "https://image.tmdb.org/t/p/w342/dNNzsstJeQxnESyH0hZcLGblLMz.jpg",
+          "playid": "tt32909364"
+        },
+        {
+          "id": 1645554,
+          "title": "Dalimb",
+          "contentType": "Movie",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "A",
+          "year": 2026,
+          "hue": 142,
+          "image": "https://image.tmdb.org/t/p/w342/8C2UXllAuBTcantXuKG7pObrvtn.jpg",
+          "playid": "tt40415766"
+        },
+        {
+          "id": 204922,
+          "title": "Before I Go to Sleep",
+          "contentType": "Movie",
+          "genres": [
+            "Mystery",
+            "Thriller"
+          ],
+          "rating": "R",
+          "year": 2014,
+          "hue": 337,
+          "image": "https://image.tmdb.org/t/p/w342/1sSWpTupVixOanIpZdLGzsKvcZS.jpg",
+          "playid": "tt1726592"
+        },
+        {
+          "id": 1068452,
+          "title": "Hi Nanna",
+          "contentType": "Movie",
+          "genres": [
+            "Drama",
+            "Family",
+            "Romance"
+          ],
+          "rating": "U",
+          "year": 2023,
+          "hue": 78,
+          "image": "https://image.tmdb.org/t/p/w342/hhMLtq9m1aK0dpY9Wcq26XeDH2z.jpg",
+          "playid": "tt25433734"
+        },
+        {
+          "id": 691704,
+          "title": "Gaalipata 2",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy"
+          ],
+          "rating": "12A",
+          "year": 2022,
+          "hue": 29,
+          "image": "https://image.tmdb.org/t/p/w342/bA68sKaX8aOnWeKKpLLUriCmY2C.jpg",
+          "playid": "tt10290116"
+        },
+        {
+          "id": 1591961,
+          "title": "My Crazy Feminist Girlfriend",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy",
+            "Romance"
+          ],
+          "rating": "15",
+          "year": 2026,
+          "hue": 103,
+          "image": "https://image.tmdb.org/t/p/w342/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+          "playid": "tt39107065"
+        }
+      ]
+    },
+    {
+      "id": "popular-trending",
+      "title": "Popular & Trending Now",
+      "layout": "horizontalPosterCarousel",
+      "items": [
+        {
+          "id": 1196943,
+          "title": "Chhaava",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Drama",
+            "History"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 271,
+          "image": "https://image.tmdb.org/t/p/w342/ubRsrzb6NRW8YhVTJ6jG1kpNvCi.jpg",
+          "playid": "tt27922706"
+        },
+        {
+          "id": 11436,
+          "title": "Bigg Boss",
+          "contentType": "TV Show",
+          "genres": [
+            "Family",
+            "Reality"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 343,
+          "image": "https://image.tmdb.org/t/p/w342/AspHixRhWg5q8sOER7BoZ3U6xsn.jpg",
+          "playid": "tt1281973"
+        },
+        {
+          "id": 281722,
+          "title": "O Saathi Re",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 65,
+          "image": "https://image.tmdb.org/t/p/w342/eX2DKTgy9BFD0YWqUShhJsDf14P.jpg",
+          "playid": "tt35933285"
+        },
+        {
+          "id": 14544,
+          "title": "Koffee with Karan",
+          "contentType": "TV Show",
+          "genres": [
+            "Talk"
+          ],
+          "rating": "A",
+          "year": 2026,
+          "hue": 340,
+          "image": "https://image.tmdb.org/t/p/w342/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+          "playid": "tt0445883"
+        },
+        {
+          "id": 1645554,
+          "title": "Dalimb",
+          "contentType": "Movie",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "A",
+          "year": 2026,
+          "hue": 142,
+          "image": "https://image.tmdb.org/t/p/w342/8C2UXllAuBTcantXuKG7pObrvtn.jpg",
+          "playid": "tt40415766"
+        },
+        {
+          "id": 101352,
+          "title": "Panchayat",
+          "contentType": "TV Show",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "rating": "UA 13+",
+          "year": 2026,
+          "hue": 238,
+          "image": "https://image.tmdb.org/t/p/w342/8ivTX5q2otqXvH815BcOhxVkTPW.jpg",
+          "playid": "tt12004706"
+        },
+        {
+          "id": 1276778,
+          "title": "Jhamkudi",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy",
+            "Horror"
+          ],
+          "rating": "UA",
+          "year": 2024,
+          "hue": 160,
+          "image": "https://image.tmdb.org/t/p/w342/WV1qNsQFUKdP4bdUIyWkUVAV8W.jpg",
+          "playid": "tt32151957"
+        },
+        {
+          "id": 1419390,
+          "title": "Vash Level 2",
+          "contentType": "Movie",
+          "genres": [
+            "Fantasy",
+            "Horror",
+            "Thriller"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 37,
+          "image": "https://image.tmdb.org/t/p/w342/uTZU5eG5Afs0CLO9DlYVDW5pnfS.jpg",
+          "playid": "tt35529436"
+        },
+        {
+          "id": 1015981,
+          "title": "Jolly LLB 3",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "rating": "UA 16+",
+          "year": 2025,
+          "hue": 202,
+          "image": "https://image.tmdb.org/t/p/w342/bwRoU9p5GvjxgPfmIgsfcJ4ydng.jpg",
+          "playid": "tt27996020"
+        },
+        {
+          "id": 261545,
+          "title": "The Royals",
+          "contentType": "TV Show",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 122,
+          "image": "https://image.tmdb.org/t/p/w342/nnD4364ToXZwDpFWEnY94xzykIs.jpg",
+          "playid": "tt33098081"
+        },
+        {
+          "id": 1525636,
+          "title": "Heer Express",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Family"
+          ],
+          "rating": "UA 13+",
+          "year": 2025,
+          "hue": 33,
+          "image": "https://image.tmdb.org/t/p/w342/4rgfq74rY9ZuBixODvLoROEphd2.jpg",
+          "playid": "tt28754073"
+        },
+        {
+          "id": 1142921,
+          "title": "Tere Ishk Mein",
+          "contentType": "Movie",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "rating": "UA 16+",
+          "year": 2025,
+          "hue": 243,
+          "image": "https://image.tmdb.org/t/p/w342/7FsHlW9z7gDhDE4EXAE2WcXUVQj.jpg",
+          "playid": "tt28142095"
+        },
+        {
+          "id": 1434543,
+          "title": "Ek Deewane Ki Deewaniyat",
+          "contentType": "Movie",
+          "genres": [
+            "Drama",
+            "Romance",
+            "Thriller"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 151,
+          "image": "https://image.tmdb.org/t/p/w342/eQGzsELM0n6FOngNRGEIx9nqDwV.jpg",
+          "playid": "tt35727678"
+        },
+        {
+          "id": 1238164,
+          "title": "Gustaakh Ishq",
+          "contentType": "Movie",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "rating": "UA 13+",
+          "year": 2025,
+          "hue": 8,
+          "image": "https://image.tmdb.org/t/p/w342/eEl28LCW1DsXTRhmdlo2vjuaP5X.jpg",
+          "playid": "tt30007502"
+        },
+        {
+          "id": 316879,
+          "title": "Chiraiya",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "A",
+          "year": 2026,
+          "hue": 37,
+          "image": "https://image.tmdb.org/t/p/w342/cNoZPewe859o7JAI1Qde4lrZjrN.jpg",
+          "playid": "tt40828245"
+        }
+      ]
+    },
+    {
+      "id": "critically-acclaimed",
+      "title": "Critically Acclaimed Hits",
+      "layout": "horizontalPosterCarousel",
+      "items": [
+        {
+          "id": 1196943,
+          "title": "Chhaava",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Drama",
+            "History"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 271,
+          "image": "https://image.tmdb.org/t/p/w342/ubRsrzb6NRW8YhVTJ6jG1kpNvCi.jpg",
+          "playid": "tt27922706"
+        },
+        {
+          "id": 399579,
+          "title": "Alita: Battle Angel",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Science-fiction"
+          ],
+          "rating": "UA",
+          "year": 2019,
+          "hue": 211,
+          "image": "https://image.tmdb.org/t/p/w342/xRWht48C2V8XNfzvPehyClOvDni.jpg",
+          "playid": "tt0437086"
+        },
+        {
+          "id": 950396,
+          "title": "The Gorge",
+          "contentType": "Movie",
+          "genres": [
+            "Romance",
+            "Science-fiction",
+            "Thriller"
+          ],
+          "rating": "UA 16+",
+          "year": 2025,
+          "hue": 18,
+          "image": "https://image.tmdb.org/t/p/w342/7iMBZzVZtG0oBug4TfqDb9ZxAOa.jpg",
+          "playid": "tt13654226"
+        },
+        {
+          "id": 1481600,
+          "title": "Operation Kabul",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Drama",
+            "History",
+            "War"
+          ],
+          "rating": "NR",
+          "year": 2025,
+          "hue": 219,
+          "image": "https://image.tmdb.org/t/p/w342/3cnmJVJA3CGVBYdSOrniTuPeuCM.jpg",
+          "playid": "tt34375721"
+        },
+        {
+          "id": 95396,
+          "title": "Severance",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Sci-fi-fantasy"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 1,
+          "image": "https://image.tmdb.org/t/p/w342/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+          "playid": "tt11280740"
+        },
+        {
+          "id": 11436,
+          "title": "Bigg Boss",
+          "contentType": "TV Show",
+          "genres": [
+            "Family",
+            "Reality"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 343,
+          "image": "https://image.tmdb.org/t/p/w342/AspHixRhWg5q8sOER7BoZ3U6xsn.jpg",
+          "playid": "tt1281973"
+        },
+        {
+          "id": 233732,
+          "title": "Jo Bachay Hain Sang Samait Lo",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "NC16",
+          "year": 2026,
+          "hue": 167,
+          "image": "https://image.tmdb.org/t/p/w342/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+          "playid": "tt28756872"
+        },
+        {
+          "id": 70523,
+          "title": "Dark",
+          "contentType": "TV Show",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery",
+            "Sci-fi-fantasy"
+          ],
+          "rating": "A",
+          "year": 2017,
+          "hue": 213,
+          "image": "https://image.tmdb.org/t/p/w342/mTNtzdhe4KNuySkTwTY1rHoniEz.jpg",
+          "playid": "tt5753856"
+        },
+        {
+          "id": 281722,
+          "title": "O Saathi Re",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 65,
+          "image": "https://image.tmdb.org/t/p/w342/eX2DKTgy9BFD0YWqUShhJsDf14P.jpg",
+          "playid": "tt35933285"
+        },
+        {
+          "id": 1136423,
+          "title": "Meiyazhagan",
+          "contentType": "Movie",
+          "genres": [
+            "Drama",
+            "Family"
+          ],
+          "rating": "U",
+          "year": 2024,
+          "hue": 211,
+          "image": "https://image.tmdb.org/t/p/w342/ngDEH7YqVaMCAD4LpNxRl6ScJnw.jpg",
+          "playid": "tt26758372"
+        },
+        {
+          "id": 288672,
+          "title": "Pride and Prejudice",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "TV-PG",
+          "year": 2026,
+          "hue": 181,
+          "image": "https://image.tmdb.org/t/p/w342/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+          "playid": "tt36475261"
+        },
+        {
+          "id": 1588626,
+          "title": "In a Holidaze",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy",
+            "Fantasy",
+            "Romance"
+          ],
+          "rating": "PG-13",
+          "year": 2026,
+          "hue": 87,
+          "image": "https://image.tmdb.org/t/p/w342/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+          "playid": "tt34691287"
+        },
+        {
+          "id": 14544,
+          "title": "Koffee with Karan",
+          "contentType": "TV Show",
+          "genres": [
+            "Talk"
+          ],
+          "rating": "A",
+          "year": 2026,
+          "hue": 340,
+          "image": "https://image.tmdb.org/t/p/w342/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+          "playid": "tt0445883"
+        },
+        {
+          "id": 1803837,
+          "title": "Summer Holidays",
+          "contentType": "Movie",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Family"
+          ],
+          "rating": "NR",
+          "year": 2026,
+          "hue": 61,
+          "image": "https://image.tmdb.org/t/p/w342/cud7NYBCaB5nmljeBGGPnrjYlMj.jpg",
+          "playid": "tt43089752"
+        },
+        {
+          "id": 1402181,
+          "title": "Scene",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime",
+            "Romance"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 261,
+          "image": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+          "playid": "tt38192494"
+        }
+      ]
+    },
+    {
+      "id": "action-thrillers",
+      "title": "Blockbuster Action & Thrillers",
+      "layout": "horizontalPosterCarousel",
+      "items": [
+        {
+          "id": 1196943,
+          "title": "Chhaava",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Drama",
+            "History"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 271,
+          "image": "https://image.tmdb.org/t/p/w342/ubRsrzb6NRW8YhVTJ6jG1kpNvCi.jpg",
+          "playid": "tt27922706"
+        },
+        {
+          "id": 399579,
+          "title": "Alita: Battle Angel",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Science-fiction"
+          ],
+          "rating": "UA",
+          "year": 2019,
+          "hue": 211,
+          "image": "https://image.tmdb.org/t/p/w342/xRWht48C2V8XNfzvPehyClOvDni.jpg",
+          "playid": "tt0437086"
+        },
+        {
+          "id": 1481600,
+          "title": "Operation Kabul",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Drama",
+            "History",
+            "War"
+          ],
+          "rating": "NR",
+          "year": 2025,
+          "hue": 219,
+          "image": "https://image.tmdb.org/t/p/w342/3cnmJVJA3CGVBYdSOrniTuPeuCM.jpg",
+          "playid": "tt34375721"
+        },
+        {
+          "id": 1402181,
+          "title": "Scene",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime",
+            "Romance"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 261,
+          "image": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+          "playid": "tt38192494"
+        },
+        {
+          "id": 1137888,
+          "title": "The Man with the Bag",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Family",
+            "Fantasy"
+          ],
+          "rating": "PG",
+          "year": 2026,
+          "hue": 179,
+          "image": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+          "playid": "tt16995302"
+        },
+        {
+          "id": 575265,
+          "title": "Mission: Impossible - The Final Reckoning",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Thriller"
+          ],
+          "rating": "UA 13+",
+          "year": 2025,
+          "hue": 252,
+          "image": "https://image.tmdb.org/t/p/w342/iKPsC9EFUafRP9SrUznI61getVP.jpg",
+          "playid": "tt9603208"
+        },
+        {
+          "id": 1234821,
+          "title": "Jurassic World Rebirth",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Science-fiction"
+          ],
+          "rating": "UA 13+",
+          "year": 2025,
+          "hue": 257,
+          "image": "https://image.tmdb.org/t/p/w342/1RICxzeoNCAO5NpcRMIgg1XT6fm.jpg",
+          "playid": "tt31036941"
+        },
+        {
+          "id": 1061474,
+          "title": "Superman",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Science-fiction"
+          ],
+          "rating": "UA 13+",
+          "year": 2025,
+          "hue": 190,
+          "image": "https://image.tmdb.org/t/p/w342/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+          "playid": "tt5950044"
+        },
+        {
+          "id": 1263029,
+          "title": "Thammudu",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Drama"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 304,
+          "image": "https://image.tmdb.org/t/p/w342/5rhjx4KLaLrZNxzsBY8j8U6Pntu.jpg",
+          "playid": "tt27235882"
+        },
+        {
+          "id": 1425641,
+          "title": "Maargan",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Crime",
+            "Mystery",
+            "Thriller"
+          ],
+          "rating": "UA",
+          "year": 2025,
+          "hue": 192,
+          "image": "https://image.tmdb.org/t/p/w342/sgNetedu19Ar9LkUXGNheh9NL1D.jpg",
+          "playid": "tt33949346"
+        },
+        {
+          "id": 1175942,
+          "title": "The Bad Guys 2",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Comedy",
+            "Crime",
+            "Family"
+          ],
+          "rating": "UA 13+",
+          "year": 2025,
+          "hue": 259,
+          "image": "https://image.tmdb.org/t/p/w342/26oSPnq0ct59l07QOXZKyzsiRtN.jpg",
+          "playid": "tt30017619"
+        },
+        {
+          "id": 1035259,
+          "title": "The Naked Gun",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 121,
+          "image": "https://image.tmdb.org/t/p/w342/rwla9vqzrKVVKVKiOuROTIXGsxj.jpg",
+          "playid": "tt3402138"
+        },
+        {
+          "id": 1058424,
+          "title": "Hope",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Mystery",
+            "Science-fiction"
+          ],
+          "rating": "A",
+          "year": 2026,
+          "hue": 283,
+          "image": "https://image.tmdb.org/t/p/w342/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+          "playid": "tt27369017"
+        },
+        {
+          "id": 1007734,
+          "title": "Nobody 2",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 108,
+          "image": "https://image.tmdb.org/t/p/w342/svXVRoRSu6zzFtCzkRsjZS7Lqpd.jpg",
+          "playid": "tt28996126"
+        },
+        {
+          "id": 1153399,
+          "title": "Coolie",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 220,
+          "image": "https://image.tmdb.org/t/p/w342/kr36awqmziEI5mfUElsHB0pj9zP.jpg",
+          "playid": "tt27441481"
+        }
+      ]
+    },
+    {
+      "id": "scifi-fantasy",
+      "title": "Sci-Fi & Fantasy Epics",
+      "layout": "horizontalPosterCarousel",
+      "items": [
+        {
+          "id": 95396,
+          "title": "Severance",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Sci-fi-fantasy"
+          ],
+          "rating": "A",
+          "year": 2025,
+          "hue": 1,
+          "image": "https://image.tmdb.org/t/p/w342/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+          "playid": "tt11280740"
+        },
+        {
+          "id": 11436,
+          "title": "Bigg Boss",
+          "contentType": "TV Show",
+          "genres": [
+            "Family",
+            "Reality"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 343,
+          "image": "https://image.tmdb.org/t/p/w342/AspHixRhWg5q8sOER7BoZ3U6xsn.jpg",
+          "playid": "tt1281973"
+        },
+        {
+          "id": 233732,
+          "title": "Jo Bachay Hain Sang Samait Lo",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "NC16",
+          "year": 2026,
+          "hue": 167,
+          "image": "https://image.tmdb.org/t/p/w342/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+          "playid": "tt28756872"
+        },
+        {
+          "id": 70523,
+          "title": "Dark",
+          "contentType": "TV Show",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery",
+            "Sci-fi-fantasy"
+          ],
+          "rating": "A",
+          "year": 2017,
+          "hue": 213,
+          "image": "https://image.tmdb.org/t/p/w342/mTNtzdhe4KNuySkTwTY1rHoniEz.jpg",
+          "playid": "tt5753856"
+        },
+        {
+          "id": 281722,
+          "title": "O Saathi Re",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 65,
+          "image": "https://image.tmdb.org/t/p/w342/eX2DKTgy9BFD0YWqUShhJsDf14P.jpg",
+          "playid": "tt35933285"
+        },
+        {
+          "id": 288672,
+          "title": "Pride and Prejudice",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "TV-PG",
+          "year": 2026,
+          "hue": 181,
+          "image": "https://image.tmdb.org/t/p/w342/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+          "playid": "tt36475261"
+        },
+        {
+          "id": 14544,
+          "title": "Koffee with Karan",
+          "contentType": "TV Show",
+          "genres": [
+            "Talk"
+          ],
+          "rating": "A",
+          "year": 2026,
+          "hue": 340,
+          "image": "https://image.tmdb.org/t/p/w342/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+          "playid": "tt0445883"
+        },
+        {
+          "id": 206285,
+          "title": "Nacho",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "TV-MA",
+          "year": 2023,
+          "hue": 256,
+          "image": "https://image.tmdb.org/t/p/w342/bcfpovydjIs6PnIPrc04A1SVCcx.jpg",
+          "playid": "tt18261546"
+        },
+        {
+          "id": 87739,
+          "title": "The Queen's Gambit",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "A",
+          "year": 2020,
+          "hue": 210,
+          "image": "https://image.tmdb.org/t/p/w342/zU0htwkhNvBQdVSIKB9s6hgVeFK.jpg",
+          "playid": "tt10048342"
+        },
+        {
+          "id": 94605,
+          "title": "Arcane",
+          "contentType": "TV Show",
+          "genres": [
+            "Action-adventure",
+            "Animation",
+            "Sci-fi-fantasy"
+          ],
+          "rating": "A",
+          "year": 2024,
+          "hue": 293,
+          "image": "https://image.tmdb.org/t/p/w342/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
+          "playid": "tt11126994"
+        },
+        {
+          "id": 87108,
+          "title": "Chernobyl",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "UA 16+",
+          "year": 2019,
+          "hue": 11,
+          "image": "https://image.tmdb.org/t/p/w342/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
+          "playid": "tt7366338"
+        },
+        {
+          "id": 310209,
+          "title": "Nine to Six",
+          "contentType": "TV Show",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "rating": "TV-G",
+          "year": 2026,
+          "hue": 220,
+          "image": "https://image.tmdb.org/t/p/w342/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+          "playid": "tt41743360"
+        },
+        {
+          "id": 101352,
+          "title": "Panchayat",
+          "contentType": "TV Show",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "rating": "UA 13+",
+          "year": 2026,
+          "hue": 238,
+          "image": "https://image.tmdb.org/t/p/w342/8ivTX5q2otqXvH815BcOhxVkTPW.jpg",
+          "playid": "tt12004706"
+        },
+        {
+          "id": 233686,
+          "title": "Karma",
+          "contentType": "TV Show",
+          "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "rating": "M18",
+          "year": 2025,
+          "hue": 49,
+          "image": "https://image.tmdb.org/t/p/w342/nZ7SFBgEhgSCaQFFActjcBQeIV1.jpg",
+          "playid": "tt29921070"
+        },
+        {
+          "id": 316702,
+          "title": "Final Table",
+          "contentType": "TV Show",
+          "genres": [
+            "Drama"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 237,
+          "image": "https://image.tmdb.org/t/p/w342/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg",
+          "playid": "tt49692512"
+        }
+      ]
+    },
+    {
+      "id": "animation-family",
+      "title": "Animation & Family Favorites",
+      "layout": "horizontalPosterCarousel",
+      "items": [
+        {
+          "id": 94605,
+          "title": "Arcane",
+          "contentType": "TV Show",
+          "genres": [
+            "Action-adventure",
+            "Animation",
+            "Sci-fi-fantasy"
+          ],
+          "rating": "A",
+          "year": 2024,
+          "hue": 293,
+          "image": "https://image.tmdb.org/t/p/w342/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
+          "playid": "tt11126994"
+        },
+        {
+          "id": 1175942,
+          "title": "The Bad Guys 2",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Comedy",
+            "Crime",
+            "Family"
+          ],
+          "rating": "UA 13+",
+          "year": 2025,
+          "hue": 259,
+          "image": "https://image.tmdb.org/t/p/w342/26oSPnq0ct59l07QOXZKyzsiRtN.jpg",
+          "playid": "tt30017619"
+        },
+        {
+          "id": 1327819,
+          "title": "Hoppers",
+          "contentType": "Movie",
+          "genres": [
+            "Adventure",
+            "Animation",
+            "Comedy",
+            "Family",
+            "Science-fiction"
+          ],
+          "rating": "UA 7+",
+          "year": 2026,
+          "hue": 24,
+          "image": "https://image.tmdb.org/t/p/w342/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+          "playid": "tt26443616"
+        },
+        {
+          "id": 314271,
+          "title": "Bass X Machina",
+          "contentType": "TV Show",
+          "genres": [
+            "Animation",
+            "Sci-fi-fantasy",
+            "Western"
+          ],
+          "rating": "UA 16+",
+          "year": 2026,
+          "hue": 281,
+          "image": "https://image.tmdb.org/t/p/w342/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
+          "playid": "tt39957390"
+        },
+        {
+          "id": 404368,
+          "title": "Ralph Breaks the Internet",
+          "contentType": "Movie",
+          "genres": [
+            "Adventure",
+            "Animation",
+            "Comedy",
+            "Family",
+            "Science-fiction"
+          ],
+          "rating": "U",
+          "year": 2018,
+          "hue": 298,
+          "image": "https://image.tmdb.org/t/p/w342/iVCrhBcpDaHGvv7CLYbK6PuXZo1.jpg",
+          "playid": "tt5848272"
+        },
+        {
+          "id": 324857,
+          "title": "Spider-Man: Into the Spider-Verse",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Science-fiction"
+          ],
+          "rating": "U",
+          "year": 2018,
+          "hue": 253,
+          "image": "https://image.tmdb.org/t/p/w342/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+          "playid": "tt4633694"
+        },
+        {
+          "id": 125909,
+          "title": "Batman: Caped Crusader",
+          "contentType": "TV Show",
+          "genres": [
+            "Action-adventure",
+            "Animation",
+            "Crime",
+            "Mystery"
+          ],
+          "rating": "TV-14",
+          "year": 2026,
+          "hue": 166,
+          "image": "https://image.tmdb.org/t/p/w342/zCHmmoqtLsIsou866osiWtIWmoA.jpg",
+          "playid": "tt14681596"
+        },
+        {
+          "id": 1595124,
+          "title": "Steps",
+          "contentType": "Movie",
+          "genres": [
+            "Adventure",
+            "Animation",
+            "Comedy",
+            "Family",
+            "Fantasy"
+          ],
+          "rating": "PG",
+          "year": 2026,
+          "hue": 264,
+          "image": "https://image.tmdb.org/t/p/w342/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+          "playid": "tt14413964"
+        },
+        {
+          "id": 1383072,
+          "title": "Mahavatar Narsimha",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Animation",
+            "Drama",
+            "Fantasy"
+          ],
+          "rating": "UA 13+",
+          "year": 2025,
+          "hue": 275,
+          "image": "https://image.tmdb.org/t/p/w342/eQKigyEgoisgvtLtLpSR94ghbcw.jpg",
+          "playid": "tt34365591"
+        },
+        {
+          "id": 1465063,
+          "title": "Forgotten Island",
+          "contentType": "Movie",
+          "genres": [
+            "Adventure",
+            "Animation",
+            "Comedy",
+            "Family",
+            "Fantasy"
+          ],
+          "rating": "U",
+          "year": 2026,
+          "hue": 274,
+          "image": "https://image.tmdb.org/t/p/w342/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
+          "playid": "tt36583977"
+        },
+        {
+          "id": 1311031,
+          "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Animation",
+            "Fantasy"
+          ],
+          "rating": "UA 13+",
+          "year": 2025,
+          "hue": 281,
+          "image": "https://image.tmdb.org/t/p/w342/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+          "playid": "tt32820897"
+        },
+        {
+          "id": 117736,
+          "title": "The Legend of Hanuman",
+          "contentType": "TV Show",
+          "genres": [
+            "Action-adventure",
+            "Animation",
+            "Sci-fi-fantasy"
+          ],
+          "rating": "UA 7+",
+          "year": 2026,
+          "hue": 198,
+          "image": "https://image.tmdb.org/t/p/w342/5PBsrG43twpomowfSHjNfug7FWF.jpg",
+          "playid": "tt13854248"
+        },
+        {
+          "id": 569094,
+          "title": "Spider-Man: Across the Spider-Verse",
+          "contentType": "Movie",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Science-fiction"
+          ],
+          "rating": "UA",
+          "year": 2023,
+          "hue": 102,
+          "image": "https://image.tmdb.org/t/p/w342/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+          "playid": "tt9362722"
+        }
+      ]
+    }
+  ],
+  "testOptions": {
+    "showHero": true,
+    "showSectionTitles": true,
+    "showContentBadges": true,
+    "showRankNumbers": true,
+    "showBottomNavigation": true,
+    "imageFit": "cover"
+  },
+  "searchCards": [
+    {
+      "id": 220542,
+      "title": "The Apothecary Diaries",
+      "contentType": "TV Show",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "rating": "U/A 16+",
+      "year": 2023,
+      "hue": 336,
+      "image": "https://image.tmdb.org/t/p/w780/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+      "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
+      "category": "Trending Series"
+    },
+    {
+      "id": 123542,
+      "title": "LINK CLICK",
+      "contentType": "TV Show",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": "U/A 16+",
+      "year": 2021,
+      "hue": 187,
+      "image": "https://image.tmdb.org/t/p/w780/hCt2bLRGTCjHGqtV5FP3Img6w1h.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/w3agwUSMpJ4X9t1jGrDtqqRPjDQ.jpg",
+      "overview": "Using superpowers to enter their clientele’s photos one by one, Cheng Xiaoshi and Lu Guang take their work seriously at “Time Photo Studio,” a small photography shop set in the backdrop of a modern metropolis. Each job can be full of danger, but nothing is more important than fulfilling every order, no matter the scale…or peril involved!",
+      "category": "Hot Search"
+    },
+    {
+      "id": 96677,
+      "title": "Lupin",
+      "contentType": "TV Show",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "rating": "U/A 13+",
+      "year": 2021,
+      "hue": 176,
+      "image": "https://image.tmdb.org/t/p/w780/h6Z2oogE4mJk2uffdtIlLhb0EHx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
+      "overview": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family.",
+      "category": "Upcoming Release"
+    },
+    {
+      "id": 105248,
+      "title": "Cyberpunk: Edgerunners",
+      "contentType": "TV Show",
+      "genres": [
+        "Animation",
+        "Action & Adventure"
+      ],
+      "rating": "U/A 16+",
+      "year": 2022,
+      "hue": 195,
+      "image": "https://image.tmdb.org/t/p/w780/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4NmCfWHzytiKM3riCMcbVYBJhlB.jpg",
+      "overview": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner.",
+      "category": "Most Watched"
+    },
+    {
+      "id": 120911,
+      "title": "The Terminal List",
+      "contentType": "TV Show",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ],
+      "rating": "U/A 13+",
+      "year": 2022,
+      "hue": 294,
+      "image": "https://image.tmdb.org/t/p/w780/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2qS2LGqsAyT1NEDeIj24Hp2IR10.jpg",
+      "overview": "Navy SEAL Commander James Reece turns to vengeance as he investigates the mysterious forces behind the murder of his entire platoon. Free from the military's command structure, Reece applies the lessons he's learned from nearly two decades of warfare to hunt down the people responsible.",
+      "category": "Top Pick"
+    },
+    {
+      "id": 213375,
+      "title": "VisionQuest",
+      "contentType": "TV Show",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "rating": "U/A 16+",
+      "year": 2026,
+      "hue": 274,
+      "image": "https://image.tmdb.org/t/p/w780/xK27l5uwaVyZSlENWnmLlWwDQNS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "category": "Popular Right Now"
+    },
+    {
+      "id": 288673,
+      "title": "Carrie",
+      "contentType": "TV Show",
+      "genres": [
+        "Mystery",
+        "Drama"
+      ],
+      "rating": "U/A 16+",
+      "year": 2026,
+      "hue": 30,
+      "image": "https://image.tmdb.org/t/p/w780/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
+      "overview": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
+      "category": "Trending Series"
+    },
+    {
+      "id": 213562,
+      "title": "Crystal Lake",
+      "contentType": "TV Show",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "rating": "U/A 16+",
+      "year": 2026,
+      "hue": 135,
+      "image": "https://image.tmdb.org/t/p/w780/3ENhExiD2fcjk5FX0AcAXcvLu9N.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wxiBsKFEOOFK8eQStWOykNORlXY.jpg",
+      "overview": "Single mother Pam Voorhees has been unable to shake her grief after her young, sickly son Jason tragically drowned in the town lake almost a year before. When two strangers arrive at Pam's door digging into her past, a disturbing chain of events is set into motion, leaving the townspeople of Crystal Lake wondering: just who is Pam Voorhees?",
+      "category": "Hot Search"
+    },
+    {
+      "id": 314360,
+      "title": "YAGA",
+      "contentType": "TV Show",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": "U",
+      "year": 2026,
+      "hue": 332,
+      "image": "https://image.tmdb.org/t/p/w780/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lVCFOjUDlZLMvTJxQ2t78MjTIqL.jpg",
+      "overview": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
+      "category": "Upcoming Release"
+    },
+    {
+      "id": 316702,
+      "title": "Final Table",
+      "contentType": "TV Show",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "U/A 16+",
+      "year": 2026,
+      "hue": 47,
+      "image": "https://image.tmdb.org/t/p/w780/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/anwMEnTDkhv5qJ8wXSRieCvFHGs.jpg",
+      "overview": "The Table: K-Chef 2026 brings together Korea's top chefs to compete for the title of the country's best chef. Mysterious world-renowned chef Chris K., also known as Kang Han, Song-yi, who is fighting to save her restaurant, perfectionist star chef Woo-jin, and chefs with stories of their own face off in a fierce culinary battle. More than a competition, they find comfort in food and one another.",
+      "category": "Most Watched"
+    }
+  ]
+}
