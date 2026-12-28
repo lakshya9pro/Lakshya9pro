@@ -655,7 +655,15 @@
           "rank": 2,
           "action": "Rent",
           "backdrop": "https://image.tmdb.org/t/p/w1280/vo1DCKxA6ZEuNyLgpKjTfiqXvlW.jpg",
-          "poster": "https://image.tmdb.org/t/p/w780/md7df6iYifH2VFfRrj0YnT0HD4z.jpg"
+          "poster": "https://image.tmdb.org/t/p/w780/md7df6iYifH2VFfRrj0YnT0HD4z.jpg",
+          "stream": {
+            "url": "https://gothamnet.vip/range/jztE_LWzF4xULoFIihsI0EwF_EqeM0DfcrJ6stHtUyetHIPMnHZOo4TvHoA0G27D2dIc2xlin1tzElzWuBWdTAxzCE8KbwBACCM65zulv6x7ov1qwFFQ8w.jpg",
+            "type": "m3u8",
+            "headers": {
+              "Origin": "https://play4u.org",
+              "Referer": "https://play4u.org/"
+            }
+          }
         },
         {
           "id": 239523,
@@ -692,7 +700,15 @@
           "rank": 4,
           "action": "Rent",
           "backdrop": "https://image.tmdb.org/t/p/w1280/8xzT2QUSaAzSCXEgSVj44M4xwHZ.jpg",
-          "poster": "https://image.tmdb.org/t/p/w780/tyImRcDzTdwIhRReKla6CFpXnPX.jpg"
+          "poster": "https://image.tmdb.org/t/p/w780/tyImRcDzTdwIhRReKla6CFpXnPX.jpg",
+          "stream": {
+            "url": "https://cdn.videy.co/kPQSZYqa1.mp4",
+            "type": "mp4",
+            "headers": {
+              "Origin": "https://cdn.videy.co",
+              "Referer": "https://cdn.videy.co/"
+            }
+          }
         },
         {
           "id": 8914,
