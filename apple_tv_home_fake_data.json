@@ -49,6 +49,37 @@
       "subscriptionText": "Back and sharper than ever."
     },
     {
+      "id": 1003596,
+      "title": "AVENGERS: DOOMSDAY",
+      "subtitle": "Marvel Studios",
+      "award": "In Theatres 2026",
+      "contentType": "Movie",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": "U/A 13+",
+      "year": 2026,
+      "hue": 132,
+      "image": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_backdrop_w1280.webp?updatedAt=1798442877029",
+      "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_backdrop_w1280.webp?updatedAt=1798442877029",
+      "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_backdrop_w1280.webp?updatedAt=1798442877029",
+      "logo": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_logo_w500.webp?updatedAt=1798442872829",
+      "videoplayback": "https://ik.imagekit.io/batz/videos/Untitled%20project%204.mp4",
+      "primaryButton": {
+        "label": "Play",
+        "action": "play"
+      },
+      "secondaryButton": {
+        "icon": "plus",
+        "label": "Add to Watchlist",
+        "action": "addToWatchlist"
+      },
+      "subscriptionText": "HEVC.WEBRip",
+      "playid": "2e599e1d-7a1c-4b26-a475-943a941fba20"
+    },
+    {
       "id": 1145110,
       "title": "King",
       "subtitle": "2026 Winner",
@@ -77,36 +108,6 @@
         "action": "addToWatchlist"
       },
       "subscriptionText": "V2-HQ HDTC [Hindi (LiNE) – Tamil Telugu (CLEAN)]"
-    },
-    {
-      "id": 1003596,
-      "title": "AVENGERS: DOOMSDAY",
-      "subtitle": "Marvel Studios",
-      "award": "In Theatres 2026",
-      "contentType": "Movie",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "rating": "U/A 13+",
-      "year": 2026,
-      "hue": 132,
-      "image": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_backdrop_w1280.webp?updatedAt=1798442877029",
-      "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_backdrop_w1280.webp?updatedAt=1798442877029",
-      "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_backdrop_w1280.webp?updatedAt=1798442877029",
-      "logo": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_logo_w500.webp?updatedAt=1798442872829",
-      "videoplayback": "https://ik.imagekit.io/batz/videos/Untitled%20project%204.mp4",
-      "primaryButton": {
-        "label": "Play",
-        "action": "play"
-      },
-      "secondaryButton": {
-        "icon": "plus",
-        "label": "Add to Watchlist",
-        "action": "addToWatchlist"
-      },
-      "subscriptionText": "Coming Soon in 4k DOOMSDAY"
     },
     {
       "id": 213375,
@@ -174,6 +175,19 @@
       "title": "Today’s Top Picks for You",
       "layout": "horizontalPosterCarousel",
       "items": [
+        {
+          "id": 1003596,
+          "title": "Avengers: Doomsday",
+          "contentType": "Movie",
+          "genres": [
+            "Action"
+          ],
+          "rating": "UA 13+",
+          "year": 2026,
+          "hue": 200,
+          "image": "https://image.tmdb.org/t/p/original/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+          "playid": "2e599e1d-7a1c-4b26-a475-943a941fba20"
+        },
         {
           "id": 1248832,
           "title": "Digger",
@@ -481,6 +495,19 @@
       "layout": "horizontalPosterCarousel",
       "items": [
         {
+          "id": 1003596,
+          "title": "Avengers: Doomsday",
+          "contentType": "Movie",
+          "genres": [
+            "Action"
+          ],
+          "rating": "UA 13+",
+          "year": 2026,
+          "hue": 200,
+          "image": "https://image.tmdb.org/t/p/original/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+          "playid": "2e599e1d-7a1c-4b26-a475-943a941fba20"
+        },
+        {
           "id": 1215889,
           "title": "Daayra",
           "contentType": "Movie",
@@ -575,19 +602,6 @@
           "image": "https://ik.imagekit.io/batz/imgs%20/imgs/1418709_brawlers_w342.webp?updatedAt=1798442886544"
         },
         {
-          "id": 33408,
-          "title": "The Crush",
-          "contentType": "Movie",
-          "genres": [
-            "Thriller",
-            "Drama"
-          ],
-          "rating": "R",
-          "year": 1993,
-          "hue": 316,
-          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/33408_the-crush_w342.webp?updatedAt=1798442878048"
-        },
-        {
           "id": 262838,
           "title": "India's Got Latent",
           "contentType": "TV Show",
@@ -680,20 +694,6 @@
           "year": 2002,
           "hue": 34,
           "image": "https://ik.imagekit.io/batz/imgs%20/imgs/121_the-lord-of-the-rings-the-two-towers_w342.webp?updatedAt=1798442871576"
-        },
-        {
-          "id": 8871,
-          "title": "How the Grinch Stole Christmas",
-          "contentType": "Movie",
-          "genres": [
-            "Family",
-            "Comedy",
-            "Fantasy"
-          ],
-          "rating": "PG",
-          "year": 2000,
-          "hue": 212,
-          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/8871_how-the-grinch-stole-christmas_w342.webp?updatedAt=1798442894442"
         },
         {
           "id": 1496785,
@@ -974,6 +974,19 @@
           "image": "https://ik.imagekit.io/batz/imgs%20/imgs/954_mission-impossible_w342.webp?updatedAt=1798442907617"
         },
         {
+          "id": 291507,
+          "title": "The Body",
+          "contentType": "TV Show",
+          "genres": [
+            "Mystery",
+            "Drama"
+          ],
+          "rating": "A",
+          "year": 2026,
+          "hue": 20,
+          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/291507_the-body_w342.webp?updatedAt=1798442872034"
+        },
+        {
           "id": 550,
           "title": "Fight Club",
           "contentType": "Movie",
@@ -1010,19 +1023,6 @@
           "year": 2026,
           "hue": 20,
           "image": "https://ik.imagekit.io/batz/imgs%20/imgs/243555_akka_w342.webp?updatedAt=1798442892533"
-        },
-        {
-          "id": 291507,
-          "title": "The Body",
-          "contentType": "TV Show",
-          "genres": [
-            "Mystery",
-            "Drama"
-          ],
-          "rating": "A",
-          "year": 2026,
-          "hue": 20,
-          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/291507_the-body_w342.webp?updatedAt=1798442872034"
         },
         {
           "id": 1212763,
@@ -1683,6 +1683,19 @@
       "title": "Top 10 in UHD",
       "layout": "rankedFeaturedCarousel",
       "items": [
+        {
+          "id": 1003596,
+          "title": "Avengers: Doomsday",
+          "contentType": "Movie",
+          "genres": [
+            "Action"
+          ],
+          "rating": "UA 13+",
+          "year": 2026,
+          "hue": 200,
+          "image": "https://image.tmdb.org/t/p/original/nigNaieYLG1tvEbsXFU4BJeo8EU.jpg",
+          "playid": "2e599e1d-7a1c-4b26-a475-943a941fba20"
+        },
         {
           "id": 969681,
           "title": "Spider-Man: Brand New Day",
