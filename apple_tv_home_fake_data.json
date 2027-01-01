@@ -22,7 +22,7 @@
       "id": 259909,
       "title": "Dexter: Resurrection",
       "subtitle": "",
-      "award": "Best Thriller Television Series",
+      "award": "",
       "contentType": "TV Show",
       "genres": [
         "Crime",
@@ -34,7 +34,7 @@
       "hue": 200,
       "image": "https://image.tmdb.org/t/p/original/gVHRicZwsqFsInklNfTkGKo2UzC.jpg",
       "backdrop": "https://image.tmdb.org/t/p/original/vNGH7ebT15mW0s5ROnFPFvesdme.jpg",
-      "poster": "https://image.tmdb.org/t/p/original/gVHRicZwsqFsInklNfTkGKo2UzC.jpg",
+      "poster": "https://image.tmdb.org/t/p/original/vNGH7ebT15mW0s5ROnFPFvesdme.jpg",
       "logo": "https://image.tmdb.org/t/p/original/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
       "videoplayback": "https://ik.imagekit.io/batz/videos/Was%20EP%207%20the%20best%20one%20so%20far%20l%20Dexter%20Resurrection%20edit%20-%20MENTE%20MA%20l%20LIKE%20&%20SUB%20.mp4",
       "primaryButton": {
@@ -94,7 +94,7 @@
       "hue": 132,
       "image": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_backdrop_w1280.webp?updatedAt=1798442877029",
       "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_backdrop_w1280.webp?updatedAt=1798442877029",
-      "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_poster_w780.webp?updatedAt=1798442874143",
+      "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_backdrop_w1280.webp?updatedAt=1798442877029",
       "logo": "https://ik.imagekit.io/batz/imgs%20/imgs/1003596_avengers-doomsday_logo_w500.webp?updatedAt=1798442872829",
       "videoplayback": "https://ik.imagekit.io/batz/videos/Untitled%20project%204.mp4",
       "primaryButton": {
@@ -1693,34 +1693,40 @@
           ],
           "rating": "U/A 13+",
           "year": 2026,
-          "hdid": "78kg1vnvmm1eqxg",
+          "hdid": "",
           "hue": 355,
           "image": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_top10_w780.webp?updatedAt=1798442873077",
-          "badge": "NEW MOVIE",
+          "badge": "4K",
           "rank": 1,
           "action": "Rent",
           "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_top10_w780.webp?updatedAt=1798442873077",
-          "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_poster_w780.webp?updatedAt=1798442900220"
+          "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_poster_w780.webp?updatedAt=1798442900220",
+          "stream": {
+            "url": "https://ik.imagekit.io/batz/m3u8/ad199208518b.txt",
+            "type": "m3u8",
+            "headers": {}
+          }
         },
         {
-          "id": 23738,
-          "title": "Quantum Quest: A Cassini Space Odyssey",
+          "id": 1384528,
+          "title": "O.M Operation Mole",
           "contentType": "Movie",
           "genres": [
-            "Family",
-            "Animation"
+            "Crime",
+            "Thriller",
+            "Action"
           ],
-          "rating": "U/A 13+",
-          "year": 2010,
-          "hue": 225,
-          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/23738_quantum-quest-a-cassini-space-odyssey_top10_w780.webp?updatedAt=1798442907380",
-          "badge": "POPULAR",
+          "rating": "U/A 16+",
+          "year": 2026,
+          "hue": 200,
+          "image": "https://image.tmdb.org/t/p/original/9kV6hyh3KdLfyzumjemAAN1IwZx.jpg",
+          "badge": "TOP 10",
           "rank": 2,
-          "action": "Rent",
-          "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/23738_quantum-quest-a-cassini-space-odyssey_top10_w780.webp?updatedAt=1798442907380",
-          "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/23738_quantum-quest-a-cassini-space-odyssey_poster_w780.webp?updatedAt=1798442900415",
+          "action": "Hindi Tamil Telugu Malayalam Kannada",
+          "backdrop": "https://image.tmdb.org/t/p/original/9kV6hyh3KdLfyzumjemAAN1IwZx.jpg",
+          "poster": "https://image.tmdb.org/t/p/original/hNGbeyfGZAjNx4360jZWBiaqolb.jpg",
           "stream": {
-            "url": "https://gothamnet.vip/range/jztE_LWzF4xULoFIihsI0EwF_EqeM0DfcrJ6stHtUyetHIPMnHZOo4TvHoA0G27D2dIc2xlin1tzElzWuBWdTAxzCE8KbwBACCM65zulv6x7ov1qwFFQ8w.jpg",
+            "url": "https://vesperlyn.vip/range/eEYGWRJkSdae5uJabC-Pjh-sAtTvEKwu0U_ZNf_MCwO5g1fdYSQYNpnaJffwV-GjMg99IxxXorQ_llMhhKB8FmZoSaOr7g5iFoK9Byno3A7KZWD2ZwFM6DUq33nEjg.js",
             "type": "m3u8",
             "headers": {
               "Origin": "https://play4u.org",
@@ -1729,154 +1735,48 @@
           }
         },
         {
-          "id": 239523,
-          "title": "Hunter x Hunter: The Last Mission",
+          "id": 1322273,
+          "title": "Aakasam Lo Oka Tara",
           "contentType": "Movie",
           "genres": [
-            "Adventure",
-            "Animation"
+            "Drama",
+            "Romance"
           ],
           "rating": "U/A 13+",
-          "year": 2013,
-          "stid": "4zwbvrrbpVsK6Rr",
-          "hue": 165,
-          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/239523_hunter-x-hunter-the-last-mission_top10_w780.webp?updatedAt=1798442888316",
+          "year": 2026,
+          "hue": 200,
+          "image": "https://image.tmdb.org/t/p/original/ti8K4PFdvjqPNaBYHP5xbNsvg2d.jpg",
           "badge": "TOP 10",
           "rank": 3,
-          "action": "Rent",
-          "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/239523_hunter-x-hunter-the-last-mission_top10_w780.webp?updatedAt=1798442888316",
-          "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/239523_hunter-x-hunter-the-last-mission_poster_w780.webp?updatedAt=1798442907091"
-        },
-        {
-          "id": 36288,
-          "title": "Night and the City",
-          "contentType": "Movie",
-          "genres": [
-            "Crime",
-            "Drama"
-          ],
-          "rating": "U/A 13+",
-          "year": 1992,
-          "hue": 280,
-          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/36288_night-and-the-city_top10_w780.webp?updatedAt=1798442874430",
-          "badge": "TOP 10",
-          "rank": 4,
-          "action": "Rent",
-          "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/36288_night-and-the-city_top10_w780.webp?updatedAt=1798442874430",
-          "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/36288_night-and-the-city_poster_w780.webp?updatedAt=1798442891121",
+          "action": "Hindi Tamil Telugu Malayalam Kannada",
+          "backdrop": "https://image.tmdb.org/t/p/original/gYb25J3Wp9BSZ5vIuS8se7uqaoc.jpg",
+          "poster": "https://image.tmdb.org/t/p/original/ti8K4PFdvjqPNaBYHP5xbNsvg2d.jpg",
           "stream": {
-            "url": "https://cdn.videy.co/kPQSZYqa1.mp4",
-            "type": "mp4",
+            "url": "https://valerianna.top/range/pjncls84kTH9bu-YgC7uj_lSVOBGYPwxmRhCuUaVSvd46LGmlqyLxVmSoNuic6k9gZsek6tGA3K3A50giuCMm8FRDOyfOFbb6redycytkoSBda9uB9xWTxVp5o5t4SPp.js",
+            "type": "m3u8",
             "headers": {
-              "Origin": "https://cdn.videy.co",
-              "Referer": "https://cdn.videy.co/"
+              "Origin": "https://play4u.org",
+              "Referer": "https://play4u.org/"
             }
           }
         },
         {
-          "id": 8914,
-          "title": "Deep Blue Sea",
+          "id": 1654912,
+          "title": "Mayan: Chapter 1 ",
           "contentType": "Movie",
           "genres": [
-            "Action",
             "Horror"
           ],
           "rating": "U/A 13+",
-          "year": 1999,
-          "hue": 205,
-          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/8914_deep-blue-sea_top10_w780.webp?updatedAt=1798442883061",
+          "year": 2026,
+          "hdid": "mtk3ak5z1gqvlgv",
+          "hue": 200,
+          "image": "https://image.tmdb.org/t/p/original/aJNMLT7w4nl4uAUVpmH1Dn9M5c3.jpg",
           "badge": "TOP 10",
-          "rank": 5,
+          "rank": 4,
           "action": "Rent",
-          "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/8914_deep-blue-sea_top10_w780.webp?updatedAt=1798442883061",
-          "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/8914_deep-blue-sea_poster_w780.webp?updatedAt=1798442899343"
-        },
-        {
-          "id": 1184918,
-          "title": "The Wild Robot",
-          "contentType": "Movie",
-          "genres": [
-            "Family",
-            "Animation"
-          ],
-          "rating": "U/A 13+",
-          "year": 2024,
-          "hue": 120,
-          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/1184918_the-wild-robot_top10_w780.webp?updatedAt=1798442872707",
-          "badge": "TOP 10",
-          "rank": 6,
-          "action": "Rent",
-          "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/1184918_the-wild-robot_top10_w780.webp?updatedAt=1798442872707",
-          "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/1184918_the-wild-robot_poster_w780.webp?updatedAt=1798442901222"
-        },
-        {
-          "id": 1487622,
-          "title": "Golden Hour",
-          "contentType": "Movie",
-          "genres": [
-            "Drama"
-          ],
-          "rating": "U/A 13+",
-          "year": 2025,
-          "hue": 35,
-          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/1487622_golden-hour_top10_w780.webp?updatedAt=1798442873987",
-          "badge": "TOP 10",
-          "rank": 7,
-          "action": "Rent",
-          "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/1487622_golden-hour_top10_w780.webp?updatedAt=1798442873987",
-          "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/1487622_golden-hour_poster_w780.webp?updatedAt=1798442889357"
-        },
-        {
-          "id": 204037,
-          "title": "Desert Runners",
-          "contentType": "Movie",
-          "genres": [
-            "Documentary"
-          ],
-          "rating": "U/A 13+",
-          "year": 2013,
-          "hue": 25,
-          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/204037_desert-runners_top10_w780.webp?updatedAt=1798442870954",
-          "badge": "TOP 10",
-          "rank": 8,
-          "action": "Rent",
-          "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/204037_desert-runners_top10_w780.webp?updatedAt=1798442870954",
-          "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/204037_desert-runners_poster_w780.webp?updatedAt=1798442895178"
-        },
-        {
-          "id": 616651,
-          "title": "Stillwater",
-          "contentType": "Movie",
-          "genres": [
-            "Drama",
-            "Crime"
-          ],
-          "rating": "U/A 13+",
-          "year": 2021,
-          "hue": 190,
-          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/616651_stillwater_top10_w780.webp?updatedAt=1798442872695",
-          "badge": "TOP 10",
-          "rank": 9,
-          "action": "Rent",
-          "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/616651_stillwater_top10_w780.webp?updatedAt=1798442872695",
-          "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/616651_stillwater_poster_w780.webp?updatedAt=1798442874041"
-        },
-        {
-          "id": 63424,
-          "title": "Fermat's Last Theorem",
-          "contentType": "Movie",
-          "genres": [
-            "Documentary"
-          ],
-          "rating": "U/A 13+",
-          "year": 1996,
-          "hue": 245,
-          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/63424_fermats-last-theorem_top10_w780.webp?updatedAt=1798442892762",
-          "badge": "TOP 10",
-          "rank": 10,
-          "action": "Rent",
-          "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/63424_fermats-last-theorem_top10_w780.webp?updatedAt=1798442892762",
-          "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/63424_fermats-last-theorem_poster_w780.webp?updatedAt=1798442907055"
+          "backdrop": "https://image.tmdb.org/t/p/original/aJNMLT7w4nl4uAUVpmH1Dn9M5c3.jpg",
+          "poster": "https://image.tmdb.org/t/p/original/eioBAH5Se0esRIzXEascEsQSmTV.jpg"
         }
       ]
     },
