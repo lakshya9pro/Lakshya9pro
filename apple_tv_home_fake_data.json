@@ -1694,7 +1694,8 @@
           "year": 2026,
           "hue": 200,
           "image": "https://image.tmdb.org/t/p/original/nigNaieYLG1tvEbsXFU4BJeo8EU.jpg",
-          "playid": "2e599e1d-7a1c-4b26-a475-943a941fba20"
+          "playid": "2e599e1d-7a1c-4b26-a475-943a941fba20",
+          "poster": "https://image.tmdb.org/t/p/original/fRhDNyscqaw5n61JKmnOjv1fCuC.jpg"
         },
         {
           "id": 969681,
@@ -1710,12 +1711,12 @@
           "hue": 355,
           "image": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_top10_w780.webp?updatedAt=1798442873077",
           "badge": "4K",
-          "rank": 1,
+          "rank": 2,
           "action": "Rent",
           "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_top10_w780.webp?updatedAt=1798442873077",
           "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_poster_w780.webp?updatedAt=1798442900220",
           "stream": {
-            "url": "https://ik.imagekit.io/batz/m3u8/ad199208518b.txt",
+            "url": "https://ik.imagekit.io/batz/m3u8/e9fc2b2ff414.txt",
             "type": "m3u8",
             "headers": {}
           }
@@ -1734,7 +1735,7 @@
           "hue": 200,
           "image": "https://image.tmdb.org/t/p/original/9kV6hyh3KdLfyzumjemAAN1IwZx.jpg",
           "badge": "TOP 10",
-          "rank": 2,
+          "rank": 3,
           "action": "Hindi Tamil Telugu Malayalam Kannada",
           "backdrop": "https://image.tmdb.org/t/p/original/9kV6hyh3KdLfyzumjemAAN1IwZx.jpg",
           "poster": "https://image.tmdb.org/t/p/original/hNGbeyfGZAjNx4360jZWBiaqolb.jpg",
@@ -1760,7 +1761,7 @@
           "hue": 200,
           "image": "https://image.tmdb.org/t/p/original/ti8K4PFdvjqPNaBYHP5xbNsvg2d.jpg",
           "badge": "TOP 10",
-          "rank": 3,
+          "rank": 4,
           "action": "Hindi Tamil Telugu Malayalam Kannada",
           "backdrop": "https://image.tmdb.org/t/p/original/gYb25J3Wp9BSZ5vIuS8se7uqaoc.jpg",
           "poster": "https://image.tmdb.org/t/p/original/ti8K4PFdvjqPNaBYHP5xbNsvg2d.jpg",
@@ -1786,7 +1787,7 @@
           "hue": 200,
           "image": "https://image.tmdb.org/t/p/original/aJNMLT7w4nl4uAUVpmH1Dn9M5c3.jpg",
           "badge": "TOP 10",
-          "rank": 4,
+          "rank": 5,
           "action": "Rent",
           "backdrop": "https://image.tmdb.org/t/p/original/aJNMLT7w4nl4uAUVpmH1Dn9M5c3.jpg",
           "poster": "https://image.tmdb.org/t/p/original/eioBAH5Se0esRIzXEascEsQSmTV.jpg"
@@ -5737,6 +5738,122 @@
           "year": 2026,
           "hue": 10,
           "image": "https://ik.imagekit.io/batz/imgs%20/imgs/1315772_minions-monsters_w342.webp?updatedAt=1798442904812"
+        }
+      ]
+    },
+    {
+      "id": "india-top-10-copy",
+      "title": "NEW THINGS",
+      "layout": "rankedFeaturedCarousel",
+      "items": [
+        {
+          "id": 1003596,
+          "title": "Avengers: Doomsday",
+          "contentType": "Movie",
+          "genres": [
+            "Action"
+          ],
+          "rating": "UA 13+",
+          "year": 2026,
+          "hue": 200,
+          "image": "https://image.tmdb.org/t/p/original/nigNaieYLG1tvEbsXFU4BJeo8EU.jpg",
+          "playid": "2e599e1d-7a1c-4b26-a475-943a941fba20",
+          "poster": "https://image.tmdb.org/t/p/original/fRhDNyscqaw5n61JKmnOjv1fCuC.jpg"
+        },
+        {
+          "id": 969681,
+          "title": "Spider-Man: Brand New Day",
+          "contentType": "Movie",
+          "genres": [
+            "Science Fiction",
+            "Action"
+          ],
+          "rating": "U/A 13+",
+          "year": 2026,
+          "hdid": "",
+          "hue": 355,
+          "image": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_top10_w780.webp?updatedAt=1798442873077",
+          "badge": "4K",
+          "rank": 2,
+          "action": "Rent",
+          "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_top10_w780.webp?updatedAt=1798442873077",
+          "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_poster_w780.webp?updatedAt=1798442900220",
+          "stream": {
+            "url": "https://ik.imagekit.io/batz/m3u8/ad199208518b.txt",
+            "type": "m3u8",
+            "headers": {}
+          }
+        },
+        {
+          "id": 1384528,
+          "title": "O.M Operation Mole",
+          "contentType": "Movie",
+          "genres": [
+            "Crime",
+            "Thriller",
+            "Action"
+          ],
+          "rating": "U/A 16+",
+          "year": 2026,
+          "hue": 200,
+          "image": "https://image.tmdb.org/t/p/original/9kV6hyh3KdLfyzumjemAAN1IwZx.jpg",
+          "badge": "TOP 10",
+          "rank": 3,
+          "action": "Hindi Tamil Telugu Malayalam Kannada",
+          "backdrop": "https://image.tmdb.org/t/p/original/9kV6hyh3KdLfyzumjemAAN1IwZx.jpg",
+          "poster": "https://image.tmdb.org/t/p/original/hNGbeyfGZAjNx4360jZWBiaqolb.jpg",
+          "stream": {
+            "url": "https://vesperlyn.vip/range/eEYGWRJkSdae5uJabC-Pjh-sAtTvEKwu0U_ZNf_MCwO5g1fdYSQYNpnaJffwV-GjMg99IxxXorQ_llMhhKB8FmZoSaOr7g5iFoK9Byno3A7KZWD2ZwFM6DUq33nEjg.js",
+            "type": "m3u8",
+            "headers": {
+              "Origin": "https://play4u.org",
+              "Referer": "https://play4u.org/"
+            }
+          }
+        },
+        {
+          "id": 1322273,
+          "title": "Aakasam Lo Oka Tara",
+          "contentType": "Movie",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "rating": "U/A 13+",
+          "year": 2026,
+          "hue": 200,
+          "image": "https://image.tmdb.org/t/p/original/ti8K4PFdvjqPNaBYHP5xbNsvg2d.jpg",
+          "badge": "TOP 10",
+          "rank": 4,
+          "action": "Hindi Tamil Telugu Malayalam Kannada",
+          "backdrop": "https://image.tmdb.org/t/p/original/gYb25J3Wp9BSZ5vIuS8se7uqaoc.jpg",
+          "poster": "https://image.tmdb.org/t/p/original/ti8K4PFdvjqPNaBYHP5xbNsvg2d.jpg",
+          "stream": {
+            "url": "https://valerianna.top/range/pjncls84kTH9bu-YgC7uj_lSVOBGYPwxmRhCuUaVSvd46LGmlqyLxVmSoNuic6k9gZsek6tGA3K3A50giuCMm8FRDOyfOFbb6redycytkoSBda9uB9xWTxVp5o5t4SPp.js",
+            "type": "m3u8",
+            "headers": {
+              "Origin": "https://play4u.org",
+              "Referer": "https://play4u.org/"
+            }
+          }
+        },
+        {
+          "id": 1654912,
+          "title": "Mayan: Chapter 1 ",
+          "contentType": "Movie",
+          "genres": [
+            "Horror"
+          ],
+          "rating": "U/A 13+",
+          "year": 2026,
+          "hdid": "mtk3ak5z1gqvlgv",
+          "hue": 200,
+          "image": "https://image.tmdb.org/t/p/original/aJNMLT7w4nl4uAUVpmH1Dn9M5c3.jpg",
+          "badge": "TOP 10",
+          "rank": 5,
+          "action": "Rent",
+          "backdrop": "https://image.tmdb.org/t/p/original/aJNMLT7w4nl4uAUVpmH1Dn9M5c3.jpg",
+          "poster": "https://image.tmdb.org/t/p/original/eioBAH5Se0esRIzXEascEsQSmTV.jpg"
         }
       ]
     },
