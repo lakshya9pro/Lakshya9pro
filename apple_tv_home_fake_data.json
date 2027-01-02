@@ -1716,8 +1716,9 @@
           "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_top10_w780.webp?updatedAt=1798442873077",
           "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_poster_w780.webp?updatedAt=1798442900220",
           "stream": {
-            "url": "https://ik.imagekit.io/batz/m3u8/e9fc2b2ff414.txt",
+            "url": "https://ik.imagekit.io/batz/m3u8/Spider-Man:%20Brand%20New%20Day.txt",
             "type": "m3u8",
+            "proxy": "true",
             "headers": {}
           }
         },
@@ -5779,8 +5780,9 @@
           "backdrop": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_top10_w780.webp?updatedAt=1798442873077",
           "poster": "https://ik.imagekit.io/batz/imgs%20/imgs/969681_spider-man-brand-new-day_poster_w780.webp?updatedAt=1798442900220",
           "stream": {
-            "url": "https://ik.imagekit.io/batz/m3u8/ad199208518b.txt",
+            "url": "https://ik.imagekit.io/batz/m3u8/e9fc2b2ff414.txt",
             "type": "m3u8",
+            "proxy": "true",
             "headers": {}
           }
         },
